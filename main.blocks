@@ -1,133 +1,73 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="rCpbFhBSX0Du8WB|@~c~" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="|(BxmY?yuBa|+;;twJ$B"><field name="LEDS">`
-        . . . . . 
-        . . # . . 
-        . . # . . 
-        # # # # # 
-        # # # # #
-        `</field><next><block type="device_pause" id=")$+_~nhZeVrpIeQ^%P2v"><value name="pause"><shadow type="timePicker" id="*rI~3Jl+Cu_rndJ}#-{p"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="X%U;$njhcHqAdt1heTtc"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . # . . 
-        . . # . . 
-        # # # # #
-        `</field><next><block type="device_pause" id="jX6ev8!/Bs7BIh-D4ewW"><value name="pause"><shadow type="timePicker" id="]qupzNB$$wqptsQ;h:.3"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="=hQMUc09,di10ys#?bxC"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . # . . 
-        . . # . .
-        `</field><next><block type="device_pause" id="VPBq4oN9Xd7+d3Xi#7}e"><value name="pause"><shadow type="timePicker" id=",2un:@c??XxWnb-nzrov"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="0n*qn^xlUG|FG+nn5+kB"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . # . .
-        `</field><next><block type="device_pause" id="?PMp]`9hMz0p9ndpGi,R"><value name="pause"><shadow type="timePicker" id="16:X5_u-4zQY]:YY60ig"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="o3=pTkB6xR[A?y+s~rQc"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="TnoP%4z!xE}N`#11~e2_"><value name="pause"><shadow type="timePicker" id="L=]DjIcnL%7-u8x+^Y:d"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="73uy[AU!-sIY|.Z^6D%5"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . # . # .
-        `</field><next><block type="device_pause" id="ZhyyS.[LB19b?e1cu`_H"><value name="pause"><shadow type="timePicker" id="eSt%fE?Q}guhOiUhpH/H"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="q=#WRoej^n+U9KbE=WN]"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . # . # . 
-        . . . . .
-        `</field><next><block type="device_pause" id="0hFGeuflMPmcJtSZ{FaW"><value name="pause"><shadow type="timePicker" id="`U]gnkL0l9yjJK[{35Q,"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id=",dJYY#ki0@mqQx9^vzR}"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . # . # . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="}p|4HUHiAA8D24U72]Ks"><value name="pause"><shadow type="timePicker" id="5(R,i=a(gFZU6$==~8Z}"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="~_nlYRyIv49HY2+WRLi)"><field name="LEDS">`
-        . . . . . 
-        . # . # . 
-        . . . . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="M$Fs#Sjirf=#Or50]We|"><value name="pause"><shadow type="timePicker" id="j)@*u4le~s!5I$P]~f|W"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="v^5?arz{HK!f1Um(:Sv="><field name="LEDS">`
-        . . # . . 
-        # . # . # 
-        . # . # . 
-        # . # . # 
-        . . # . .
-        `</field><next><block type="device_pause" id="twU@]FxI!`%%]6;=4%Yw"><value name="pause"><shadow type="timePicker" id="93Mr!g#:FtsGSmN:q:Hn"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="9yk{YbW?ZrS+58=jAh#*"><field name="LEDS">`
-        # . # . # 
-        # . . . # 
-        . . . . . 
-        # . . . # 
-        # . # . #
-        `</field><next><block type="device_pause" id="X)icBR+qb{gqq;qiHbbZ"><value name="pause"><shadow type="timePicker" id="CP2rjb=u)E+.VeYNOW2O"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="[k6[hanWz]LL[+C8d~K{"><field name="LEDS">`
-        # . . . # 
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        # . . . #
-        `</field><next><block type="device_pause" id=".OtNuWPM8AS}:1+a?1a{"><value name="pause"><shadow type="timePicker" id=".re-faMzt7K4ntWGbB9A"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="[#RqfuTPh|($iF{r@.Kp"><field name="LEDS">`
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="j^wxd~bVlJ7[s_lvVNFU"><value name="pause"><shadow type="timePicker" id="dWs|[B|i{{^y!Y;KE,Z="><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="=P0KvvhKu1a|w(A_]/=3"><field name="LEDS">`
-        . . . . . 
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="CK;Y*Ir#WpYJnK2(OBNh" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="vf2eL.++xZ3E`RYQM^4/"><field name="LEDS">`
         # # . . . 
-        . . . # # 
+        # # . . . 
+        . . . . . 
         . . . . . 
         . . . . .
-        `</field><next><block type="device_pause" id="yz5X^,p-M!.MA)Y#M|Gq"><value name="pause"><shadow type="timePicker" id="5r~ClA+e#JA6UOMUQfCH"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="1lN;o2aEcw275aGXG}@m"><field name="LEDS">`
-        . . . . . 
-        # . . . . 
-        . . # # . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="GB{D2bucpH+SKffOW6?-"><value name="pause"><shadow type="timePicker" id="5Q]@#e9syc^LtvZE@UE_"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="-?;H_oIaT*#VrL$A*=sK"><field name="LEDS">`
+        `</field><next><block type="device_pause" id="i9XlC![%)b3NOqqodRj)"><value name="pause"><shadow type="timePicker" id="Q|FA7hFztlfXN27d.Lvv"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="/7)CXt(~Dn.Q({4;d20,"><field name="LEDS">`
+        # # . . . 
+        # # . . . 
         . . . . . 
         . . . . # 
-        . # # . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="Io0}~u_hkPpUEx=a10a/"><value name="pause"><shadow type="timePicker" id="^R,0Vt@ZRn+-]U)Oa;@1"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="0PZ-mP_eZh4$IH+`[ZCt"><field name="LEDS">`
-        . . . . . 
-        . . . # # 
+        . . . . #
+        `</field><next><block type="device_pause" id="Ef6p!ubTFQc#2jsl7Y8B"><value name="pause"><shadow type="timePicker" id="t:]gJGY^:~pe241E~sN."><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id=":r||PYWos`PW{Ms#Y*[k"><field name="LEDS">`
+        # # . . . 
         # # . . . 
         . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="c,#7I!YAf3Qhf8thQO%x"><value name="pause"><shadow type="timePicker" id="G#E_[~kjMZ!R1i;p8~li"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id=";rP[];l-yZdE5WA_s]x6"><field name="LEDS">`
+        . . . # . 
+        . . . # .
+        `</field><next><block type="device_pause" id="L}l_9=`#}kmxA_,N0Tm)"><value name="pause"><shadow type="timePicker" id="}305EQd0N.Pmbx+-8N5B"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="P!c:dj%n,ywbwuWOUDqb"><field name="LEDS">`
+        # # . . . 
+        # # . . . 
         . . . . . 
-        . . # # . 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="nk_c*wQ%Zp%{Y9=%,a7W"><value name="pause"><shadow type="timePicker" id="q[/%$fIiuLrq0gH)C1Gh"><field name="ms">100</field></shadow></value><next><block type="device_show_leds" id="U%Q}$Z=,dDn{#j`tWni8"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="Qv@fc:4`jP?`Fc8%z8vt"><value name="pause"><shadow type="timePicker" id="#XHc;o4WOvy@4i3rY/on"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="QmgAEJTgs1z]i9:5hmGM"><field name="LEDS">`
+        . # # # . 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        . # # # .
+        `</field><next><block type="device_pause" id="{P!5gVQ[V,LO`=#B;yNi"><value name="pause"><shadow type="timePicker" id="cnqzRNW`@T:oaqIj3mr:"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="M|6Z/Ot5Ge+@[Sk/SHgq"><field name="LEDS">`
+        . # # # . 
+        # # # # . 
+        # # # . . 
+        # # # # . 
+        . # # # .
+        `</field><next><block type="device_pause" id="HUL7%NHFt?43n,wOT{+Q"><value name="pause"><shadow type="timePicker" id="q@1C:etlzH@nj`JvcQ3l"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="#1G;o1GX{?bz!u7-P^)Z"><field name="LEDS">`
+        . # # . . 
+        # # # . . 
+        # # # . . 
+        # # # . . 
+        . # # . .
+        `</field><next><block type="device_pause" id="r#D0tN7%rffPV.N%5B,*"><value name="pause"><shadow type="timePicker" id="#+Q?/^K{jrzFyD!QGwN_"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id=".i1Jn.HY||-R^O#;97{."><field name="LEDS">`
+        . # # . . 
+        # # . . . 
+        # . . . . 
+        # # . . . 
+        . # # . .
+        `</field><next><block type="device_pause" id="X8uuNg/.BxkV|`P#?Fub"><value name="pause"><shadow type="timePicker" id="o7jT*vcZaZ+NSdO]/Ue9"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="vd?Qh*HLMs,wX:UzKvuR"><field name="LEDS">`
+        . . . . . 
+        # # . . . 
+        # . . . . 
+        # # . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="Y/#S6v/V;JO,=4f0EZ3~"><value name="pause"><shadow type="timePicker" id="B~vKJC%PX-QAKy!hH)jc"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="]WpZ;0Uzb;#u#g0(@0-D"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
         # . . . . 
         . . . . . 
         . . . . .
-        `</field><next><block type="device_pause" id="zQneq^bv5~sv/:)WT!~T"><value name="pause"><shadow type="timePicker" id="/#[@LKgw^$?adUcyZSqF"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="xy85O`pcd?@;Pq{nC(}N"><field name="LEDS">`
-        . . . . . 
-        . # # . . 
-        . . . . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="gSfd:(2%C6B)vTs~_1ED"><value name="pause"><shadow type="timePicker" id="9FKMcX%n-:,=Im$McA9Z"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="6JrAnhLyl{5tzH=rtp?w"><field name="LEDS">`
-        . . . . . 
-        # # . . . 
-        . . . . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="i;VZRcBlzaep7M-k`:!a"><value name="pause"><shadow type="timePicker" id="lm5PNDbb*pE;ao4S3BJ,"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="G_/+y8BP^S7pY7SEd#gn"><field name="LEDS">`
-        . . . . . 
-        # . . . . 
-        . . . . . 
-        . . . . . 
-        . . . . .
-        `</field><next><block type="device_pause" id="Yp.RfNcZ$Nytst?RlvTT"><value name="pause"><shadow type="timePicker" id="qN0M`TM[;7R@OOXu#QCw"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="M7.B!TD,GTUI+d~?l)L+"><field name="LEDS">`
+        `</field><next><block type="device_pause" id="vaDb{~F6JJDo{.79oRGy"><value name="pause"><shadow type="timePicker" id="pl}{^G;;BmZg-.i`:-p+"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="-^tAF*|JPRdqX$pJ+hQP"><field name="LEDS">`
         . . . . . 
         . . . . . 
         . . . . . 
         . . . . . 
         . . . . .
-        `</field><next><block type="device_pause" id="dj)H1n@M,j1z509@kI2A"><value name="pause"><shadow type="timePicker" id="Bsrr4eE%N|C|b0a:mPDJ"><field name="ms">50</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
+        `</field><next><block type="device_pause" id="Bl1uA8~|BLi6HdXFsI`f"><value name="pause"><shadow type="timePicker" id="uL|DPSAP@/`l*-?*).I}"><field name="ms">50</field></shadow></value><next><block type="device_print_message" id="jB?V8Xq.xM5%f08+c:}+"><value name="text"><shadow type="text" id="X.W5uz$I7TS~*_Q5I2oL"><field name="TEXT">H</field></shadow></value><next><block type="device_print_message" id="+LrM9%N(=5FbX~cv4pxm"><value name="text"><shadow type="text" id="8TlH[;8%Gl,Sa%3svVSQ"><field name="TEXT">a</field></shadow></value><next><block type="device_print_message" id="Pn2`(|E$0rV[EdFea4BA"><value name="text"><shadow type="text" id="K[PL*]KnerZ5HEw#MRCh"><field name="TEXT">p</field></shadow></value><next><block type="device_print_message" id="8srGypgmOdJD]i90H5,="><value name="text"><shadow type="text" id="@;zDH5So1__Pu/K0B3,3"><field name="TEXT">p</field></shadow></value><next><block type="device_print_message" id="/5_.dW`9BqW5Za%S*bYi"><value name="text"><shadow type="text" id="A^,5h7koW2F=,wmhU(iF"><field name="TEXT">y</field></shadow></value><next><block type="device_print_message" id="ccmXa^cU0%B1nB2D7{Pm"><value name="text"><shadow type="text" id="2W34K6bu7:CDOz_RSk`x"><field name="TEXT"></field></shadow></value><next><block type="device_print_message" id="f!o@9G!!ZJqDMmtE.-HS"><value name="text"><shadow type="text" id="POGKJ7QjGwXZ7uvZkfga"><field name="TEXT">M</field></shadow></value><next><block type="device_print_message" id="iOa,1ePU@,y@+0,Ec#CI"><value name="text"><shadow type="text" id="]oDfE2gM@Q|1[WR)xH7i"><field name="TEXT">o</field></shadow></value><next><block type="device_print_message" id="9p!C+}{G%|y:@5:IXb@T"><value name="text"><shadow type="text" id="NQ,be,nlVhL1c[ixh/N!"><field name="TEXT">o</field></shadow></value><next><block type="device_print_message" id="!m3r@_?0P!N=S|-.Zdyf"><value name="text"><shadow type="text" id="Z2Y2+u@.Um6`NL.+J7IH"><field name="TEXT">n</field></shadow></value><next><block type="device_print_message" id="2g`K9ppll.l6pcJ-KGk4"><value name="text"><shadow type="text" id="h?-?;{_|s-Y]~qv)^13H"><field name="TEXT"></field></shadow></value><next><block type="device_print_message" id="s/0qN2P{YXvl;6`B^9CA"><value name="text"><shadow type="text" id=",}m8vGU~vdY6n~1@cQa,"><field name="TEXT">F</field></shadow></value><next><block type="device_print_message" id="f?Y^1Zg5^E6e~7YzL-}~"><value name="text"><shadow type="text" id="Em:ZU%tB192}ObE.p-=W"><field name="TEXT">e</field></shadow></value><next><block type="device_print_message" id="}{M7a9.T-h8i#~H$C_mg"><value name="text"><shadow type="text" id="(z2dVXIDF0@^%fB^2C5F"><field name="TEXT">s</field></shadow></value><next><block type="device_print_message" id="fT/fX8F:sgvRY-Cz182^"><value name="text"><shadow type="text" id="1`Kd8jPI]/4yYQ7t)]t*"><field name="TEXT">t</field></shadow></value><next><block type="device_print_message" id="s:7Qfh/zA3Evr)w[XZ+6"><value name="text"><shadow type="text" id="npEp7xD%oUe+yncv!.3)"><field name="TEXT">i</field></shadow></value><next><block type="device_print_message" id="N}KJU43ymY_Ps?L+-AE*"><value name="text"><shadow type="text" id="Q/!iM.c..4^qiy*.p9JO"><field name="TEXT">v</field></shadow></value><next><block type="device_print_message" id="~FQMKO~F{?}Fw-hbd,-T"><value name="text"><shadow type="text" id="GaJ1$oKGpd}G@PHdbzgD"><field name="TEXT">a</field></shadow></value><next><block type="device_print_message" id="y,l+-Xt0t4VBesgcJ:WB"><value name="text"><shadow type="text" id="oHXwZI8j`^b8D{U::@+}"><field name="TEXT">l</field></shadow></value><next><block type="device_print_message" id="@lw3LfG3-kOH-h-g%+J?"><value name="text"><shadow type="text" id=":Y|2fNTbM0.46yg#bXOr"><field name="TEXT">!</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
